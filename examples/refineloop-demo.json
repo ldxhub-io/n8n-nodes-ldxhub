@@ -32,7 +32,7 @@
       "parameters": {
         "resource": "refineLoop",
         "binaryPropertyName": "data",
-        "model": "google/gemini-4-hydrogen",
+        "model": "google/gemini-helium",
         "options": {},
         "pollingSettings": {
           "pollingMaxAttempts": 180,
