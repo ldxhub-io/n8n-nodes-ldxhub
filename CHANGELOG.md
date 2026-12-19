@@ -15,6 +15,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/ldxhub-io/n8n-nodes-ldxhub/compare/0.12.1...HEAD)
 
+### Changed
+- Examples and templates: the hardcoded model `google/gemini-4-hydrogen`, which LDX hub retires
+  on 2027-01-02 (JST), is now its same-price successor `google/gemini-helium` (`@high` / `@low`
+  for AnalyzeDoc), so the workflows keep running as imported after that date
+
 ## [0.12.1](https://github.com/ldxhub-io/n8n-nodes-ldxhub/compare/0.12.0...0.12.1) - 2026-11-17
 
 Changes asked for by the n8n community node review of 0.12.0.
